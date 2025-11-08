@@ -1,0 +1,65 @@
+@use '/src/base/variables.scss' as v;
+
+.header {
+    padding: 24px 0;
+
+    &__container {
+        padding: 0 64px;
+    }
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &__left {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    &__link {
+        text-decoration: none;
+    }
+
+    &__logo {
+        color: v.$black;
+        font-size: 21px;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+
+    &__memory {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 109%;
+        color: v.$text-grey;
+    }
+
+    &__right {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+    }
+
+    &__contacts {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 109%;
+        color: v.$text-grey;
+    }
+
+    &__button {
+        border: 1px solid v.$black;
+        border-radius: 50px;
+        padding: 11px 24px;
+        width: 104px;
+        height: 37px;
+        background: v.$black;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 109%;
+        color: v.$white;
+        cursor: pointer;
+    }
+}
