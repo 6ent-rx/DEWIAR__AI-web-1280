@@ -1,10 +1,11 @@
-import './main.scss'
+import './body.scss'
+import FindDocument from './findDocument/findDocument';
 
 function Body() {
     return (
-        <div className='main'>
-            <div className='main__container'>
-
+        <div className='body'>
+            <div className='body__container'>
+                <FindDocument />
             </div>
         </div>
     )

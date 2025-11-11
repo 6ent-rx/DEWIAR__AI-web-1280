@@ -1,0 +1,218 @@
+@use '/src/base/variables.scss' as v;
+
+.find-document {
+    display: flex;
+    margin-top: 20px;
+    border-radius: 50px;
+    padding: 50px 63px;
+    background: v.$primary;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    &__left {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+        &-up {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        &-title {
+            max-width: 525px;
+            font-weight: 400;
+            font-size: 42px;
+            line-height: 106%;
+            letter-spacing: -0.02em;
+            color: v.$black;
+
+            & span {
+                color: v.$white;
+            }
+        }
+
+        &-text {
+            max-width: 530px;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 109%;
+            letter-spacing: -0.02em;
+            color: #161616;
+        }
+
+        &-btn-wrapper {
+            display: flex;
+            gap: 10px;
+        }
+
+        &-btn {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            border-radius: 50px;
+            justify-content: center;
+            width: 200px;
+            height: 52px;
+            background: #ecd890;
+            cursor: pointer;
+
+            &-active {
+                background: v.$black;
+
+                p {
+                    color: v.$white;
+                }
+            }
+        }
+
+        &-btn-text {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 109%;
+            color: v.$black;
+        }
+
+        &-down {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        &-situation {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        &-wrapper-img {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 100%;
+            width: 28px;
+            height: 28px;
+            background: v.$white;
+        }
+
+        &-icon {
+            width: 16px;
+            height: 21px;
+        }
+
+        &-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        &-label {
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 109%;
+            letter-spacing: -0.02em;
+            color: #161616;
+        }
+
+        &-description {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 100%;
+            color: v.$text-black;
+        }
+
+        &-boxes {
+            display: flex;
+            gap: 10px;
+        }
+
+        &-box {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            align-items: center;
+            max-width: 200px;
+            height: 138px;
+            border-radius: 8px;
+            background: v.$bg;
+            justify-content: center;
+
+            &-percent {
+                font-size: 50px;
+                color: #82B89E;
+            }
+
+            &-text {
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 109%;
+                text-align: center;
+                color: v.$text-grey;
+            }
+        }
+    }
+
+    &__right {
+        position: relative;
+
+        border-radius: 25px;
+        width: 100%;
+        max-width: 414px;
+        height: 361px;
+        background: v.$bg;
+        padding: 29px 0;
+
+        &-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        &-text {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 109%;
+            text-align: center;
+            color: #161616;
+        }
+
+        &-speed-badge {
+            position: absolute;
+            display: flex;
+            gap: 8px;
+            border-radius: 8px;
+            justify-content: center;
+            align-items: center;
+            width: 187px;
+            height: 44px;
+            box-shadow: 0 4px 6px -4px rgba(0, 0, 0, 0.1), 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            background: #fff;
+
+            &:nth-child(2) {
+                top: 65px;
+                left: 22px;
+            }
+
+            &:nth-child(4) {
+                bottom: 24px;
+                right: 27px;
+            }
+        }
+
+        &-benefit {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 100%;
+            color: #1e293b;
+
+            & span {
+                font-weight: 700;
+            }
+        }
+
+        &-img {
+            margin-top: 40px;
+        }
+    }
+}
