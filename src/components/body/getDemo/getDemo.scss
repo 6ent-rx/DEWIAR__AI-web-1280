@@ -1,0 +1,40 @@
+@use '/src/base/variables.scss' as v;
+
+.get-demo {
+    margin-top: 80px;
+    background: v.$bg;
+    padding: 50px 40px;
+
+    &__wrapper {
+        border-radius: 50px;
+        max-width: 1200px;
+        height: 350px;
+        margin: 0 auto;
+        background: url('/public/img/get-demo-bg.png') center center / cover no-repeat;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    &__title {
+        font-weight: 400;
+        max-width: 542px;
+        font-size: 40px;
+        line-height: 109%;
+        letter-spacing: -0.02em;
+        color: v.$white;
+    }
+
+    &__btn {
+        border: 1px solid v.$black;
+        border-radius: 50px;
+        width: 149px;
+        height: 37px;
+        background: v.$black;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 109%;
+        color: v.$white;
+    }
+}
