@@ -14,15 +14,15 @@ function FindDocument() {
                     </p>
                     <div className="find-document__left-btn-wrapper">
                         <div className="find-document__left-btn find-document__left-btn-active">
-                            <img src="/icons/lightning-left.svg" alt="lightning" className="find-document__left-btn-icon" />
+                            <img src="/icons/lightning-white.svg" alt="lightning" className="find-document__left-btn-icon" />
                             <p className='find-document__left-btn-text'>получить демо</p>
                         </div>
                         <div className="find-document__left-btn">
-                            <img src="/icons/cube.svg" alt="cube" className="find-document__left-btn-icon" />
+                            <img src="/icons/cube-white.svg" alt="cube" className="find-document__left-btn-icon" />
                             <p className='find-document__left-btn-text'>как работает</p>
                         </div>
                         <div className="find-document__left-btn">
-                            <img src="/icons/chek.svg" alt="chek" className="find-document__left-btn-icon" />
+                            <img src="/icons/chek-white.svg" alt="chek" className="find-document__left-btn-icon" />
                             <p className='find-document__left-btn-text'>100% безопасность</p>
                         </div>
                     </div>
@@ -54,7 +54,7 @@ function FindDocument() {
                             </p>
                         </div>
                         <div className="find-document__left-box">
-                            <div className="find-document__left-box-percent">60%</div>
+                            <div className="find-document__left-box-percent find-document__left-box-percent-green">60%</div>
                             <p className="find-document__left-box-text">
                                 длины производительного цикла
                             </p>
@@ -68,7 +68,7 @@ function FindDocument() {
                         ускоряем поиск = <br />
                         повышаем эффективность
                     </h2>
-                    <div className="find-document__right-speed-badge">
+                    <div className="find-document__right-speed-badge find-document__right-speed-badge-up">
                         <div className="find-document__right-icon">⚡️</div>
                         <div className="find-document__right-benefit">
                             <span>2 сек</span> вместо 2 часов
@@ -77,7 +77,7 @@ function FindDocument() {
 
                     <img className='find-document__right-img' src="img/real-time.svg" alt="real-time" />
 
-                    <div className="find-document__right-speed-badge">
+                    <div className="find-document__right-speed-badge find-document__right-speed-badge-down">
                         <div className="find-document__right-icon">🔒</div>
                         <div className="find-document__right-benefit">
                             <span>On-premise</span> установка

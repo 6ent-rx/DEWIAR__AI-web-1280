@@ -141,6 +141,10 @@
             &-percent {
                 font-size: 50px;
                 color: #82B89E;
+
+                &-green {
+                    color: #007D30;
+                }
             }
 
             &-text {
@@ -189,12 +193,12 @@
             box-shadow: 0 4px 6px -4px rgba(0, 0, 0, 0.1), 0 10px 15px -3px rgba(0, 0, 0, 0.1);
             background: #fff;
 
-            &:nth-child(2) {
+            &-up {
                 top: 65px;
                 left: 22px;
             }
 
-            &:nth-child(4) {
+            &-down {
                 bottom: 24px;
                 right: 27px;
             }

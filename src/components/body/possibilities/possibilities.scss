@@ -1,0 +1,98 @@
+@use '/src/base/variables.scss' as v;
+
+.possibilities {
+    margin-top: 100px;
+
+    &__title {
+        font-weight: 400;
+        font-size: 40px;
+        line-height: 109%;
+        letter-spacing: -0.02em;
+        text-align: center;
+        color: v.$text-black;
+    }
+
+    &__subtitle {
+        margin: 10px auto 0 auto;
+        max-width: 395px;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 109%;
+        text-align: center;
+        color: v.$text-grey;
+    }
+
+    &__wrapper {
+        display: flex;
+        margin-top: 30px;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    &__box {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border-radius: 20px;
+        padding: 20px;
+        max-width: 386px;
+        height: 276px;
+        background: linear-gradient(118deg, rgba(142, 225, 217, 0.5) 0%, rgba(167, 241, 194, 0.5) 99.99%);
+
+        &-up {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+        }
+
+        &-down {
+            display: flex;
+            padding: 24px 16px 16px;
+            flex-direction: column;
+            background: #f8fafc;
+            border-radius: 12px;
+            width: 100%;
+            height: 88px;
+            align-items: center;
+            gap: 8px;
+
+            &-small {
+                height: 74px;
+            }
+        }
+    }
+
+    &__label {
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 109%;
+        letter-spacing: -0.02em;
+        color: v.$text-black;
+    }
+
+    &__description {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 109%;
+        text-align: center;
+        color: v.$text-grey;
+    }
+
+    &__support-heading {
+        font-weight: 700;
+        font-size: 12px;
+        line-height: 100%;
+        text-align: center;
+        color: #475569;
+    }
+
+    &__support-list {
+        max-width: 300px;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 100%;
+        text-align: center;
+        color: #475569;
+    }
+}
