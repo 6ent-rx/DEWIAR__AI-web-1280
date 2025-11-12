@@ -1,0 +1,112 @@
+@use '/src/base/variables.scss' as v;
+
+.before-after {
+    margin-top: 48px;
+
+    &__title {
+        font-weight: 400;
+        font-size: 40px;
+        line-height: 109%;
+        letter-spacing: -0.02em;
+        text-align: center;
+        color: v.$text-black;
+
+        & span {
+            color: v.$menu;
+        }
+    }
+
+    &__subtitle {
+        margin-top: 10px;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 109%;
+        text-align: center;
+        color: v.$text-grey;
+    }
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 50px;
+    }
+
+    &__column {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 100%;
+        max-width: 580px;
+
+        &-title {
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 109%;
+            letter-spacing: -0.02em;
+            text-align: center;
+
+            &-now {
+                color: #161616;
+            }
+
+            &-down {
+                color: v.$menu;
+
+                span {
+                    text-transform: uppercase;
+                }
+            }
+        }
+    }
+
+    &__item {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        border-radius: 16px;
+        padding: 20px;
+        width: 100%;
+        max-width: 580px;
+        height: 99px;
+
+        &-now {
+            background: v.$bg;
+        }
+
+        &-down {
+            background: linear-gradient(118deg, rgba(142, 225, 217, 0.5) 0%, rgba(167, 241, 194, 0.5) 99.99%);
+        }
+    }
+
+    &__icon-wrppaer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50px;
+        width: 38px;
+        height: 38px;
+        background: v.$white;
+    }
+
+    &__text {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        max-width: 430px;
+
+        &-up {
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 109%;
+            letter-spacing: -0.02em;
+            color: v.$text-black;
+        }
+
+        &-down {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 109%;
+            color: v.$text-grey;
+        }
+    }
+}

@@ -3,6 +3,7 @@ import './body.scss'
 import FindDocument from './findDocument/findDocument';
 import Possibilities from './possibilities/possibilities';
 import GetDemo from './getDemo/getDemo';
+import BeforeAfter from './beforeAfter/beforeAfter';
 
 function Body() {
     return (
@@ -13,7 +14,7 @@ function Body() {
             </div>
             <GetDemo />
             <div className='body__container'>
-
+                <BeforeAfter />
             </div>
         </div>
     )
