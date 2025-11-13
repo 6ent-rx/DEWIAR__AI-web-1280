@@ -1,9 +1,7 @@
 @use '/src/base/variables.scss' as v;
 
 .get-demo {
-    margin-top: 80px;
-    background: v.$bg;
-    padding: 50px 40px;
+    padding: 50px 0;
 
     &__wrapper {
         border-radius: 50px;
@@ -36,5 +34,6 @@
         font-size: 14px;
         line-height: 109%;
         color: v.$white;
+        cursor: pointer;
     }
 }

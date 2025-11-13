@@ -1,7 +1,7 @@
 @use '/src/base/variables.scss' as v;
 
 .before-after {
-    margin-top: 48px;
+    padding: 48px 0 80px 0;
 
     &__title {
         font-weight: 400;
@@ -27,8 +27,9 @@
 
     &__wrapper {
         display: flex;
-        justify-content: space-between;
         margin-top: 50px;
+        gap: 40px;
+        justify-content: center;
     }
 
     &__column {

@@ -1,5 +1,11 @@
+@use '/src/base/variables.scss' as v;
+
 .body {
     &__container {
         padding: 0 40px;
+
+        &-colored {
+            background: v.$bg;
+        }
     }
 }

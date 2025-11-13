@@ -1,13 +1,16 @@
 @use '/src/base/variables.scss' as v;
 
 .find-document {
-    display: flex;
-    margin-top: 20px;
-    border-radius: 50px;
-    padding: 50px 63px;
-    background: v.$primary;
-    justify-content: space-between;
-    align-items: flex-end;
+    padding: 20px 0;
+
+    &__wrapper {
+        display: flex;
+        padding: 50px 63px;
+        justify-content: space-between;
+        align-items: flex-end;
+        background: v.$primary;
+        border-radius: 50px;
+    }
 
     &__left {
         display: flex;
