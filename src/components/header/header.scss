@@ -1,11 +1,7 @@
 @use '/src/base/variables.scss' as v;
 
 .header {
-    padding: 24px 0;
-
-    &__container {
-        padding: 0 64px;
-    }
+    padding: 24px 64px;
 
     &__wrapper {
         display: flex;
@@ -18,15 +14,12 @@
         gap: 8px;
     }
 
-    &__link {
-        text-decoration: none;
-    }
-
     &__logo {
         color: v.$black;
         font-size: 19px;
         font-weight: 700;
         text-transform: uppercase;
+        text-decoration: none;
     }
 
     &__memory {
@@ -34,6 +27,7 @@
         font-size: 14px;
         line-height: 109%;
         color: v.$text-grey;
+        text-decoration: none;
     }
 
     &__right {
@@ -47,12 +41,15 @@
         font-size: 14px;
         line-height: 109%;
         color: v.$text-grey;
+        text-decoration: none;
     }
 
     &__button {
+        display: flex;
         border: 1px solid v.$black;
         border-radius: 50px;
-        padding: 11px 24px;
+        align-items: center;
+        justify-content: center;
         width: 104px;
         height: 37px;
         background: v.$black;
@@ -61,5 +58,6 @@
         line-height: 109%;
         color: v.$white;
         cursor: pointer;
+        text-decoration: none;
     }
 }
