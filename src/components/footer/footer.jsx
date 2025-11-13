@@ -6,8 +6,12 @@ function Footer() {
         <div className='footer'>
             <div className="footer__wrapper">
                 <div className="footer__logo">
-                    <img className='footer__logo-icon' src="\icons\logo.svg" alt="logo-icon" />
-                    <div className="footer__logo-text">dewiar ai</div>
+                    <Link className='footer__logo-wrapper-icon'>
+                        <img className='footer__logo-icon' src="\icons\logo.svg" alt="logo-icon" />
+                    </Link>
+                    <Link className="footer__logo-text">
+                        dewiar ai
+                    </Link>
                 </div>
                 <div className="footer__contacts">
                     <h2 className="footer__contacts-title">Контакты</h2>
