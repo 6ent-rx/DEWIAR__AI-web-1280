@@ -70,7 +70,7 @@ function FindDocument() {
                             повышаем эффективность
                         </h2>
                         <div className="find-document__right-speed-badge find-document__right-speed-badge-up">
-                            <div className="find-document__right-icon">⚡️</div>
+                            <img src='/icons/lightning-colored.png' alt='lightning' className="find-document__right-icon" />
                             <div className="find-document__right-benefit">
                                 <span>2 сек</span> вместо 2 часов
                             </div>
@@ -79,7 +79,7 @@ function FindDocument() {
                         <img className='find-document__right-img' src="img/real-time.svg" alt="real-time" />
 
                         <div className="find-document__right-speed-badge find-document__right-speed-badge-down">
-                            <div className="find-document__right-icon">🔒</div>
+                            <img src='/icons/lock.png' alt='lock' className="find-document__right-icon" />
                             <div className="find-document__right-benefit">
                                 <span>On-premise</span> установка
                             </div>
