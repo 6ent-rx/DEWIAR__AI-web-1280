@@ -1,4 +1,5 @@
 import '../findDocument/findDocument.scss'
+import '../findDocument/findDocument-mobile.scss'
 
 function FindDocument() {
     return (
@@ -9,10 +10,14 @@ function FindDocument() {
                         <h1 className='find-document__left-title'>
                             Найдите любой документ <span>за cекунды</span>
                         </h1>
-                        <p className="find-document__left-text">
-                            ИИ-поиск по всем файлам компании: договорам, чертежам, регламентам.
-                            Больше никто не потеряется в корпоративном хаосе.
-                        </p>
+                        <div className="find-document__left-wrapper-text">
+                            <p className="find-document__left-text">
+                                ИИ-поиск по всем файлам компании: договорам, чертежам, регламентам.
+                            </p>
+                            <p className="find-document__left-text">
+                                Больше никто не потеряется в корпоративном хаосе.
+                            </p>
+                        </div>
                         <div className="find-document__left-btn-wrapper">
                             <div className="find-document__left-btn find-document__left-btn-active">
                                 <img src="/icons/lightning-white.svg" alt="lightning" className="find-document__left-btn-icon" />
@@ -31,7 +36,7 @@ function FindDocument() {
                     <div className="find-document__left-down">
                         <div className="find-document__left-situation">
                             <div className="find-document__left-wrapper-img">
-                                <img src='/icons/warning.svg' alt='' className="find-document__left-icon"></img>
+                                <img src='/icons/warning.svg' alt='warning' className="find-document__left-icon" />
                             </div>
                             <div className="find-document__left-wrapper">
                                 <h2 className='find-document__left-label'>Знакомая ситуация?</h2>

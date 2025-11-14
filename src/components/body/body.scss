@@ -9,3 +9,12 @@
         }
     }
 }
+
+@media screen and (max-width: v.$md) {
+
+    .body {
+        &__container {
+            padding: 0 16px;
+        }
+    }
+}

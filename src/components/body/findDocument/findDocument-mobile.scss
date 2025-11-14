@@ -1,0 +1,141 @@
+@use '/src/base/variables.scss' as v;
+
+@media screen and (max-width: v.$lg) {
+    .find-document {
+
+        &__wrapper {
+            padding: 90px 40px 50px 40px;
+            flex-direction: column;
+            align-items: center;
+            gap: 50px;
+        }
+
+        &__left {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+
+            &-title {
+                font-size: 36px;
+                color: v.$white;
+            }
+
+            &-btn {
+                width: 206.66px;
+            }
+
+            &-box {
+                max-width: 206.66px;
+            }
+        }
+
+        &__right {
+            max-width: 640px;
+            height: 503px;
+
+            &-speed-badge {
+
+                &-up {
+                    top: 70px;
+                    left: 39px;
+                }
+
+                &-down {
+                    bottom: 44px;
+                    right: 42px;
+                }
+            }
+
+            &-img {
+                max-width: 536px;
+                height: 362px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: v.$md) {
+    .find-document {
+
+        &__wrapper {
+            padding: 40px 16px 16px 16px;
+        }
+
+        &__left {
+
+            &-title {
+                font-size: 28px;
+                max-width: 259px;
+                color: v.$black;
+            }
+
+            &-wrapper-text {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            &-btn-wrapper {
+                flex-direction: column;
+                gap: 4px;
+            }
+
+            &-btn {
+                padding-left: 32px;
+                justify-content: flex-start;
+                width: 100%;
+            }
+
+            &-wrapper {
+                max-width: 271px;
+            }
+
+
+            &-boxes {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-auto-rows: 151px 151px;
+                gap: 4px;
+            }
+
+            &-box {
+                max-width: none;
+                padding: 20px 10px;
+                height: 151px;
+
+                &-percent {
+                    font-size: 32px;
+                }
+
+                &:nth-child(3) {
+                    grid-column: 1 / 3;
+                }
+            }
+        }
+
+        &__right {
+            padding: 16px 0;
+            // max-width: 640px;
+            height: 281px;
+
+            &-speed-badge {
+
+                &-up {
+                    top: -30px;
+                    left: 129px;
+                }
+
+                &-down {
+                    bottom: 8px;
+                    right: 0px;
+                }
+            }
+
+            &-img {
+                margin-top: 25px;
+                max-width: 391px;
+                height: 200px;
+            }
+        }
+    }
+}

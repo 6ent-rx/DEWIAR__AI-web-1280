@@ -5,7 +5,7 @@
 
     &__wrapper {
         display: flex;
-        padding: 50px 63px;
+        padding: 90px 63px 50px 63px;
         justify-content: space-between;
         align-items: flex-end;
         background: v.$primary;
@@ -135,6 +135,7 @@
             flex-direction: column;
             gap: 14px;
             align-items: center;
+            width: 100%;
             max-width: 200px;
             height: 138px;
             border-radius: 8px;
@@ -162,7 +163,6 @@
 
     &__right {
         position: relative;
-
         border-radius: 25px;
         width: 100%;
         max-width: 414px;
