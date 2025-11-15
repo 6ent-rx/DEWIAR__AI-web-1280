@@ -1,4 +1,5 @@
 import '../conectAi/conectAi.scss';
+import '../conectAi/conectAi-mobile.scss'
 
 function ConectAi() {
     return (

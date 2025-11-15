@@ -42,3 +42,11 @@
         }
     }
 }
+
+@media screen and (max-width: 375px) {
+    .before-after {
+        &__column {
+            max-width: 327px;
+        }
+    }
+}

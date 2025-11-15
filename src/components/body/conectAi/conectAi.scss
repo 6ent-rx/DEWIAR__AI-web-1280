@@ -6,10 +6,10 @@
     &__wrapper {
         background: url('/img/conect-ai-bg.png') center center / cover no-repeat;
         border-radius: 50px;
-        max-width: 1200px;
         height: 350px;
+        width: 100%;
         margin: 0 auto;
-        padding: 40px;
+        padding: 20px 40px;
         display: flex;
         flex-direction: column;
         justify-content: flex-end;
