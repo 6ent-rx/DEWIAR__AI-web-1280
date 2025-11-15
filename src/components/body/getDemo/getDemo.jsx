@@ -1,4 +1,5 @@
 import '../getDemo/getDemo.scss'
+import '../getDemo/getDemo-mobile.scss'
 
 function GetDemo() {
     return (
