@@ -1,4 +1,5 @@
 import '../weHelped/weHelped.scss'
+import '../weHelped/weHelped-mobile.scss'
 
 function WeHelped() {
     return (

@@ -27,7 +27,7 @@
     }
 }
 
-@media screen and (max-width: v.$lg) {
+@media screen and (max-width: v.$md) {
     .conect-ai {
         padding: 32px 0;
 
@@ -42,10 +42,6 @@
 
         &__boxes {
             gap: 8px;
-        }
-
-        &__box {
-            width: 335px;
         }
 
         &__text {
