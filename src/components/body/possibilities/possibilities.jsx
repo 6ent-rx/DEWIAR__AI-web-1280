@@ -1,4 +1,5 @@
 import '../possibilities/possibilities.scss';
+import '../possibilities/possibilities-mobile.scss'
 
 function Possibilities() {
     return (

@@ -1,6 +1,7 @@
 @use '/src/base/variables.scss' as v;
 
 @media screen and (max-width: v.$lg) {
+
     .find-document {
 
         &__wrapper {
@@ -59,6 +60,7 @@
 }
 
 @media screen and (max-width: v.$md) {
+
     .find-document {
 
         &__wrapper {

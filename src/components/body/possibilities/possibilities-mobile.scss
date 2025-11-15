@@ -1,0 +1,60 @@
+@use '/src/base/variables.scss' as v;
+
+@media screen and (max-width:v.$lg) {
+    .possibilities {
+        padding: 48px 0 0 0;
+
+        &__title {
+            font-size: 32px;
+        }
+
+        &__wrapper {
+            gap: 10px;
+        }
+
+        &__box {
+            max-width: 233px;
+            height: 321px;
+
+            &-down {
+                height: 102px;
+
+                &-small {
+                    height: 88px;
+                }
+            }
+        }
+
+        &__support-list {
+            max-width: 150px;
+        }
+    }
+}
+
+@media screen and (max-width:v.$md) {
+    .possibilities {
+        padding: 32px 0;
+
+        &__title {
+            font-size: 28px;
+        }
+
+        &__wrapper {
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        &__box {
+            max-width: none;
+            height: 262px;
+
+            &-down {
+                height: 88px;
+            }
+        }
+
+        &__support-list {
+            max-width: 250px;
+        }
+    }
+}

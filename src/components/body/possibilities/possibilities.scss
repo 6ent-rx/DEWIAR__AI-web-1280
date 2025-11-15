@@ -35,6 +35,7 @@
         justify-content: space-between;
         border-radius: 20px;
         padding: 20px;
+        width: 100%;
         max-width: 386px;
         height: 276px;
         background: linear-gradient(118deg, rgba(142, 225, 217, 0.5) 0%, rgba(167, 241, 194, 0.5) 99.99%);
@@ -48,7 +49,7 @@
 
         &-down {
             display: flex;
-            padding: 24px 16px 16px;
+            padding: 24px 16px 16px 16px;
             flex-direction: column;
             background: #f8fafc;
             border-radius: 12px;
