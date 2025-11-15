@@ -1,4 +1,5 @@
 import '../beforeAfter/beforeAfter.scss';
+import '../beforeAfter/beforeAfter-mobile.scss'
 
 function BeforeAfter() {
     return (
