@@ -11,9 +11,7 @@
 
     &__logo {
         display: flex;
-        align-items: flex-start;
         flex-direction: column;
-        max-width: 300px;
         width: 100%;
         gap: 60px;
 
@@ -31,7 +29,6 @@
         gap: 10px;
         flex-direction: column;
         align-items: flex-start;
-        max-width: 300px;
         width: 100%;
 
         &-title {
@@ -78,7 +75,6 @@
         gap: 10px;
         align-items: flex-start;
         flex-direction: column;
-        max-width: 300px;
         width: 100%;
 
         &-title {
@@ -110,7 +106,6 @@
         gap: 35px;
         display: flex;
         align-items: flex-start;
-        max-width: 300px;
         width: 100%;
 
         &-media {

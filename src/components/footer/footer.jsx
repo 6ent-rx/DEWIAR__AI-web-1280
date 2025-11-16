@@ -1,5 +1,6 @@
-import '../footer/footer.scss'
 import { Link } from "react-router-dom";
+import '../footer/footer.scss'
+import '../footer/footer-mobile.scss';
 
 function Footer() {
     return (

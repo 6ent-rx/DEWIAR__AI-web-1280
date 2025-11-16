@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import '../header/header.scss'
+import '../header/header-mobile.scss'
 
 function Header() {
     return (

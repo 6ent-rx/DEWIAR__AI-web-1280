@@ -1,0 +1,17 @@
+@use '/src/base/variables.scss' as v;
+
+@media screen and (max-width: v.$md) {
+    .header {
+        padding: 8px 16px;
+
+        &__left {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        &__contacts {
+            display: none;
+        }
+    }
+}

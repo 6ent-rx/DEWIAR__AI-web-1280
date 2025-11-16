@@ -1,0 +1,91 @@
+@use '/src/base/variables.scss' as v;
+
+@media screen and (max-width: v.$lg) {
+    .footer {
+
+        &__wrapper {
+            gap: 20px;
+        }
+
+        &__logo {
+            gap: 100px;
+            order: 0;
+
+            &-wrapper-icon {
+                width: 32px;
+                height: 38px;
+            }
+        }
+
+        &__contacts {
+            order: 2;
+
+            &-address {
+                font-size: 11px;
+            }
+
+            &-inn {
+                font-size: 11px;
+            }
+        }
+
+        &__partners {
+            order: 3;
+        }
+
+        &__social {
+            order: 1;
+            gap: 20px;
+            flex-direction: column;
+        }
+    }
+}
+
+@media screen and (max-width: v.$md) {
+    .footer {
+        padding: 31px 20px;
+
+        &__wrapper {
+            gap: 16px;
+            flex-direction: column;
+        }
+
+        &__logo {
+            height: 72px;
+            justify-content: space-between;
+            gap: 0;
+            flex-direction: row;
+
+            &-text {
+                font-size: 25px;
+            }
+
+            &-wrapper-icon {
+                width: 27px;
+                height: 32px;
+            }
+        }
+
+        &__partners {
+            gap: 16px;
+
+            &-wrapper {
+                gap: 16px;
+            }
+        }
+
+        &__social {
+            gap: 0;
+            justify-content: space-between;
+            flex-direction: row;
+
+            &-media {
+                width: 145px;
+            }
+
+            &-email {
+                width: 145px;
+            }
+        }
+    }
+}
